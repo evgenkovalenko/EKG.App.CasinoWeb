@@ -83,7 +83,7 @@ export function AuthModal({ open, onClose, initialTab = 'login' }: Props) {
             Sign In
           </Button>
           <p className="text-xs text-skin-muted text-center">
-            Demo: <span className="text-skin-primary">player@casino.com</span> / <span className="text-skin-primary">Player123!</span>
+            Demo: <span className="text-skin-primary">player@casino.com</span> / <span className="text-skin-primary">Player1234!</span>
           </p>
         </form>
       ) : (
